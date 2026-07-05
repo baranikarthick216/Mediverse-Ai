@@ -1,0 +1,6 @@
+{
+  "name": "MediVerse",
+  "description": "AI-Powered Smart Telemedicine and Healthcare System with symptom checker, disease prediction, verified medicine DB, appointment booking, secure chat & mock video/voice calls, prescriptions and medical history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
